@@ -1,0 +1,35 @@
+a:
+iPhone15
+AaBbbCcCDddD
+
+b:
+0
+16
+10
+
+c:
+srand(5); //only for test, you should use srand(time(NULL));
+0
+26
+10
+1
+14
+15
+100
+
+d:
+srand(1); //only for test, you should use srand(time(NULL));
+0
+1
+2
+3
+
+e:
+srand(5); //only for test, you should use srand(time(NULL));
+
+f:
+12321
+1232
+abcba
+abcb
+123abcba321
